@@ -23,7 +23,6 @@ Estou no 2º ano de Desenvolvimento de Sistemas no Ensino Médio na ETEC Registr
 - JavaScript (básico)
 
 
-<img src="https://pt.pngtree.com/free-png-vectors/a-capivara" width="300px">
 
 ---
 
