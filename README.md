@@ -23,7 +23,7 @@ Estou no 2º ano de Desenvolvimento de Sistemas no Ensino Médio na ETEC Registr
 - JavaScript (básico)
 
 
-<img src="https://www.tiktok.com/@anima.ai.br/video/7545098994624499000" width="300px">
+<img src="https://pt.pngtree.com/free-png-vectors/a-capivara" width="300px">
 
 ---
 
